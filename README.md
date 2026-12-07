@@ -87,8 +87,8 @@ Inventory and supplier system with transaction-safe stock updates and an immutab
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=alamehtab&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alamehtab&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=alamehtab&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=alamehtab&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com?user=alamehtab&theme=tokyonight&hide_border=true)
 
