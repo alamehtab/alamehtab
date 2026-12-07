@@ -98,7 +98,19 @@ Inventory and supplier system with transaction-safe stock updates and an immutab
 
 ## Let's Connect
 
-I'm open to full-stack and backend developer roles, freelance projects and collaborations. The best ways to reach me are by [![Email](https://img.shields.io/badge/Email-alamehtab2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alamehtab2002@gmail.com) or on [![LinkedIn](https://img.shields.io/badge/LinkedIn-mehtab--alam02-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehtab-alam02).
+<p align="center">
+  I'm open to full-stack and backend developer roles, freelance projects and collaborations.
+  <br/><br/>
+  The best ways to reach me are:
+  <br/><br/>
+  <a href="mailto:alamehtab2002@gmail.com">
+    <img src="https://img.shields.io/badge/Email-alamehtab2002%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/mehtab-alam02">
+    <img src="https://img.shields.io/badge/LinkedIn-mehtab--alam02-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 <div align="center">
 
