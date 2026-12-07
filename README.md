@@ -67,7 +67,7 @@ I'm a **Full Stack Developer** at Step To Soft Pvt. Ltd. (Asansol, West Bengal),
   <tr>
     <td width="100%">
       <h3>💬 Connectify - Real-Time Chat Backend (2025)</h3>
-      <p><code>Node.js</code> · <code>Socket.IO</code> · <code>Redis</code> · <code>BullMQ</code> · <code>AWS S3</code></p>
+      <p><code>React.js</code> · Node.js</code> · <code>Socket.IO</code> · <code>Redis</code> · <code>BullMQ</code> · <code>AWS S3</code></p>
       <p>One-to-one and group chat with typing indicators, online presence, last-seen, delivery and read receipts, chat history and message search. Redis helps scale WebSocket connections, BullMQ handles email and push notifications as background jobs, and media is stored on AWS S3.</p>
       <a href="https://github.com/alamehtab/Chatify"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
       <a href="https://chatify-7qag.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=render&logoColor=black" /></a>
