@@ -37,7 +37,7 @@ I'm a **Full Stack Developer** at Step To Soft Pvt. Ltd. (Asansol, West Bengal),
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="[https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWgwbjk2anM0eGQ3cHY3a2ZuZWY0azQwbTVrcHJ2b3BiNjN3NDExbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13HgwGsXF0aiGY/giphy.gif)" width="28"> Tech Stack
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="28"> Tech Stack
 
 <div align="center">
 
