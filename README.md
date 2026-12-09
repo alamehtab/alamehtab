@@ -52,7 +52,7 @@ I'm a **Full Stack Developer** at Step To Soft Pvt. Ltd. (Asansol, West Bengal),
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## <img src="https://giphy.com/embed/MZEIaQ799hT1VXMqz8" width="30"> Featured Projects
+## <iframe src="https://giphy.com/embed/MZEIaQ799hT1VXMqz8" width="480" height="355" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/FabBuilder-fabbuilder-MZEIaQ799hT1VXMqz8">via GIPHY</a></p> Featured Projects
 
 <table>
   <tr>
